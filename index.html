@@ -98,6 +98,21 @@
   }
   .frame-note strong { color: #e87722; }
 
+  /* 全书结构（图片展示） */
+  .structure { background: #fff; }
+  .structure-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 8px; }
+  .structure-card { border: 1px solid #e3e9f0; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 6px 18px rgba(13,60,99,.05); }
+  .structure-head { padding: 16px 20px; border-bottom: 1px solid #eef2f6; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .structure-head h3 { font-size: 17px; color: #0c2d4d; }
+  .structure-head .link { font-size: 13px; color: #1d6fb8; text-decoration: none; white-space: nowrap; font-weight: 600; }
+  .structure-img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+  .structure-foot { padding: 12px 20px 16px; font-size: 13px; color: #5a6b7c; background: #fbfcfe; }
+  .structure-note {
+    margin-top: 28px; padding: 18px 24px; background: #e8f1fa; border-left: 4px solid #1d6fb8;
+    border-radius: 10px; font-size: 15px; color: #12436f;
+  }
+  .structure-note strong { color: #e87722; }
+
   /* 书里有什么（交付清单） */
   .kit { background: #0c2d4d; color: #fff; }
   .kit .kicker { background: rgba(255,255,255,.12); color: #ffb26b; }
@@ -188,7 +203,7 @@
   footer { background: #0a2138; color: #7fa3c5; text-align: center; padding: 28px 0; font-size: 13px; }
 
   @media (max-width: 860px) {
-    .who-grid, .scene-grid, .value-grid, .endorse-grid, .kit-grid { grid-template-columns: 1fr; }
+    .who-grid, .scene-grid, .value-grid, .endorse-grid, .kit-grid, .structure-grid { grid-template-columns: 1fr; }
     .flow { grid-template-columns: 1fr 1fr; }
     .hero h1 { font-size: 34px; }
     h2 { font-size: 26px; }
@@ -366,7 +381,36 @@
   </div>
 </section>
 
-<!-- 屏6 书里有什么（交付清单） -->
+<!-- 屏6 一张图看懂全书结构 -->
+<section class="structure">
+  <div class="wrap">
+    <span class="kicker">THE MAP</span>
+    <h2>一张图，看懂这本书的结构</h2>
+    <p class="sub">这不是零散知识的合集，而是一张完整的体系地图。点击任意一张图，可查看高清大图。</p>
+    <div class="divider"></div>
+    <div class="structure-grid">
+      <div class="structure-card">
+        <div class="structure-head">
+          <h3>全书体系架构（体系总览）</h3>
+          <a class="link" href="images/结构总览-体系架构.png" target="_blank">查看高清大图 ↗</a>
+        </div>
+        <a href="images/结构总览-体系架构.png" target="_blank"><img class="structure-img" src="images/结构总览-体系架构.png" alt="电气安全管理体系整体架构"></a>
+        <div class="structure-foot">理念（电不伤人 / 电不起火 / 不异常断电）→ 管理（5-4-3-2-1 打法）→ 执行（四阶段 + 配套知识库）三层闭环。</div>
+      </div>
+      <div class="structure-card">
+        <div class="structure-head">
+          <h3>全书内容思维导图（四阶一链）</h3>
+          <a class="link" href="images/结构总览-思维导图.png" target="_blank">查看高清大图 ↗</a>
+        </div>
+        <a href="images/结构总览-思维导图.png" target="_blank"><img class="structure-img" src="images/结构总览-思维导图.png" alt="电气安全管理四阶一链思维导图"></a>
+        <div class="structure-foot">设计安全 → 安装与验收 → 运维维护 → 拆除报废，每一篇都配好标准程序与可直接使用的表单模板。</div>
+      </div>
+    </div>
+    <div class="structure-note"><strong>这就是这本书的骨架：</strong>上面两张图，一张讲体系怎么搭（架构图），一张讲内容怎么排（思维导图）。地图先给到你，书里每一步该怎么走，就都清楚了。</div>
+  </div>
+</section>
+
+<!-- 屏7 书里有什么（交付清单） -->
 <section class="kit">
   <div class="wrap">
     <span class="kicker">WHAT'S INSIDE</span>
@@ -409,7 +453,7 @@
   </div>
 </section>
 
-<!-- 屏7 差异对比 -->
+<!-- 屏8 差异对比 -->
 <section class="diff">
   <div class="wrap">
     <span class="kicker">WHY THIS BOOK</span>
@@ -445,7 +489,7 @@
   </div>
 </section>
 
-<!-- 屏8 作者介绍 -->
+<!-- 屏9 作者介绍 -->
 <section class="author">
   <div class="wrap">
     <span class="kicker">THE AUTHOR</span>
@@ -482,7 +526,7 @@
   </div>
 </section>
 
-<!-- 屏9 背书与预订 -->
+<!-- 屏10 背书与预订 -->
 <section class="endorse" id="buy">
   <div class="wrap">
     <span class="kicker">WHY TRUST US</span>
@@ -551,6 +595,8 @@
 
 <footer>
   《电气设施全生命周期安全管理指南》 · 中国建筑工业出版社 / 中国城市出版社 · 2026
+  <br>
+  <span style="opacity:.8;">对外公网网页：<a href="https://leschamy4-del.github.io/electrical-safety-lifecycle-guide/" target="_blank" rel="noopener" style="color:#9fc3e6;text-decoration:underline;">leschamy4-del.github.io/electrical-safety-lifecycle-guide/</a></span>
 </footer>
 
 </body>
