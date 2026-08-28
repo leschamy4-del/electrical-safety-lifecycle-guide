@@ -113,6 +113,26 @@
   }
   .structure-note strong { color: #e87722; }
 
+  /* 样章预览（设计安全篇第1章） */
+  .sample { background: #f2f6fa; }
+  .sample-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
+  .sample-card { background: #fff; border: 1px solid #e3e9f0; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(13,60,99,.06); }
+  .sample-card a { display: block; }
+  .sample-img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+  .sample-cap { text-align: center; font-size: 12px; color: #8a97a5; padding: 8px; background: #fbfcfe; border-top: 1px solid #eef2f6; }
+  .sample-bar {
+    margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    background: #fff; border: 1px solid #e3e9f0; border-radius: 12px; padding: 20px 26px;
+  }
+  .sample-bar .txt { flex: 1; min-width: 240px; font-size: 14px; color: #5a6b7c; }
+  .sample-bar .txt b { color: #0c2d4d; }
+  .sample-dl { display: inline-block; background: #1d6fb8; color: #fff; font-size: 15px; font-weight: 700; padding: 12px 32px; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+  .sample-note {
+    margin-top: 18px; padding: 14px 22px; background: #e8f1fa; border-radius: 10px;
+    font-size: 14px; color: #12436f;
+  }
+  .sample-note b { color: #e87722; }
+
   /* 书里有什么（交付清单） */
   .kit { background: #0c2d4d; color: #fff; }
   .kit .kicker { background: rgba(255,255,255,.12); color: #ffb26b; }
@@ -204,6 +224,7 @@
 
   @media (max-width: 860px) {
     .who-grid, .scene-grid, .value-grid, .endorse-grid, .kit-grid, .structure-grid { grid-template-columns: 1fr; }
+    .sample-grid { grid-template-columns: repeat(2, 1fr); }
     .flow { grid-template-columns: 1fr 1fr; }
     .hero h1 { font-size: 34px; }
     h2 { font-size: 26px; }
@@ -410,7 +431,32 @@
   </div>
 </section>
 
-<!-- 屏7 书里有什么（交付清单） -->
+<!-- 屏7 样章预览：设计安全篇 -->
+<section class="sample">
+  <div class="wrap">
+    <span class="kicker">LOOK INSIDE</span>
+    <h2>书里不是目录，是你翻开就能用的流程</h2>
+    <p class="sub">下面是本书第 1 章《基于风险的电气系统安全设计流程与要点》的完整内容预览——这一章的干货密度，就是整本书的缩影。</p>
+    <div class="divider"></div>
+    <div class="sample-grid">
+      <div class="sample-card"><a href="images/样章-设计安全篇-1.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-1.png" alt="设计安全篇第1页"></a><div class="sample-cap">P1 · 整体流程与能量致害模型</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-2.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-2.png" alt="设计安全篇第2页"></a><div class="sample-cap">P2 · 三类事故风险与危险情景四问法</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-3.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-3.png" alt="设计安全篇第3页"></a><div class="sample-cap">P3 · 风险消除类防护设施清单</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-4.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-4.png" alt="设计安全篇第4页"></a><div class="sample-cap">P4 · 风险监测与控制类防护设施</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-5.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-5.png" alt="设计安全篇第5页"></a><div class="sample-cap">P5 · 运行维护友好设计</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-6.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-6.png" alt="设计安全篇第6页"></a><div class="sample-cap">P6 · 需求验证与评审</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-7.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-7.png" alt="设计安全篇第7页"></a><div class="sample-cap">P7 · 核心审查红线与配套工具</div></div>
+      <div class="sample-card"><a href="images/样章-设计安全篇-8.png" target="_blank"><img class="sample-img" src="images/样章-设计安全篇-8.png" alt="设计安全篇第8页"></a><div class="sample-cap">P8 · 配套交付物清单</div></div>
+    </div>
+    <div class="sample-bar">
+      <div class="txt">这是<b>第 1 个阶段（设计安全篇）</b>的真实内容。整本书按同样密度，覆盖「设计 → 安装验收 → 运维 → 拆除报废」四个阶段。点击任意一页可放大查看，也可以下载全文 PDF。</div>
+      <a class="sample-dl" href="images/电气设计流程与要点.pdf" download>下载全文 · 设计安全篇 PDF</a>
+    </div>
+    <div class="sample-note"><b>看懂这段就懂了这本书的写作方式：</b>把每一个环节都讲到「为什么、是什么、怎么做」，并配好可直接套用的工具表单——这也是前面所有卖点的出处。</div>
+  </div>
+</section>
+
+<!-- 屏8 书里有什么（交付清单） -->
 <section class="kit">
   <div class="wrap">
     <span class="kicker">WHAT'S INSIDE</span>
