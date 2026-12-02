@@ -184,6 +184,25 @@
   .endorse-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.15); border-radius: 12px; padding: 24px; }
   .endorse-card .e-t { font-size: 16px; font-weight: 700; margin-bottom: 10px; color: #ffb26b; }
   .endorse-card p { font-size: 14px; color: #d3e2f2; }
+  .editions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 26px; }
+  .edition-card {
+    background: rgba(255,255,255,.09); border: 1.5px solid rgba(255,178,107,.35);
+    border-radius: 14px; padding: 28px;
+  }
+  .edition-card.full { border-color: rgba(159,195,228,.4); background: rgba(255,255,255,.06); }
+  .edition-tag {
+    display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 1.2px;
+    padding: 4px 12px; border-radius: 16px; margin-bottom: 12px;
+    background: rgba(232,119,34,.22); color: #ffb26b;
+  }
+  .edition-card.full .edition-tag { background: rgba(29,111,184,.32); color: #9fc3e4; }
+  .edition-card h3 { font-size: 21px; font-weight: 800; color: #fff; margin-bottom: 6px; }
+  .edition-meta { font-size: 13.5px; font-weight: 600; color: #ffb26b; margin-bottom: 14px; }
+  .edition-card.full .edition-meta { color: #9fc3e4; }
+  .edition-card ul { list-style: none; font-size: 14px; color: #dcecfb; }
+  .edition-card ul li { padding: 5px 0 5px 18px; position: relative; }
+  .edition-card ul li::before { content: "✓"; position: absolute; left: 0; color: #ffb26b; font-weight: 700; }
+  .edition-card.full ul li::before { color: #7cc0ff; }
   .endorse .cta-wrap {
     text-align: center; margin-top: 42px; background: rgba(255,255,255,.06);
     border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 34px 28px;
@@ -199,7 +218,7 @@
   footer { background: #0a2138; color: #7fa3c5; text-align: center; padding: 28px 0; font-size: 13px; line-height: 1.8; }
 
   @media (max-width: 900px) {
-    .who-grid, .value-grid, .endorse-grid, .kit-grid, .p-grid, .flow { grid-template-columns: 1fr; }
+    .who-grid, .value-grid, .endorse-grid, .editions-grid, .kit-grid, .p-grid, .flow { grid-template-columns: 1fr; }
     .hero h1 { font-size: 32px; }
     h2 { font-size: 26px; }
     .author-flex { flex-direction: column; }
@@ -222,16 +241,16 @@
     <div class="publisher">English Kindle Edition · Adapted from the Published Chinese Engineering Guide (ISBN 978-7-112-32906-9)</div>
     <h1>Electrical Facility Full-Lifecycle<br>Safety Management Guide</h1>
     <p class="tagline">Helping Electrical Engineers Master Safety &amp; EHS Pros Master Electrical Systems</p>
-    <p class="lead">Not another static code compilation—an actionable, field-tested engineering management system engineered to protect industrial plants, R&amp;D facilities, and commercial operations from day-one blueprint to safe decommissioning.</p>
+    <p class="lead"><strong>Built to be used on site, not just read on a shelf.</strong> Not another static code compilation—an actionable, field-tested engineering toolkit and management system engineered to protect industrial plants, R&amp;D facilities, and commercial operations from day-one blueprint to safe decommissioning.</p>
     <div class="chips">
-      <span class="chip">4-Stage Full Lifecycle</span>
+      <span class="chip">Built for Use, Not Passive Reading</span>
+      <span class="chip">1 Lightweight Edition + 1 Complete Edition</span>
       <span class="chip">5-4-3-2-1 Architecture</span>
-      <span class="chip">IEC/EN &amp; GB Dual Baseline</span>
       <span class="chip">40+ Ready-to-Use Checklists</span>
     </div>
     <div class="cta">
-      <a class="btn" href="#kindle-release">Explore the English Edition</a>
-      <span class="btn-note">Amazon Kindle (KDP) eBook Edition in preparation · Concise Field Guide launching first, followed by the full 13-chapter edition</span>
+      <a class="btn" href="#kindle-release">Explore the English Editions</a>
+      <span class="btn-note">Two English Editions via Amazon Kindle (KDP): <strong>1 Lightweight Field Guide</strong> (launching first) + <strong>1 Complete 13-Chapter Book Edition</strong></span>
     </div>
   </div>
 </section>
@@ -528,9 +547,9 @@
 <!-- What's Inside -->
 <section class="kit">
   <div class="wrap">
-    <span class="kicker">WHAT'S INSIDE</span>
+    <span class="kicker">WHAT'S INSIDE · BUILT FOR FIELD USE</span>
     <h2>Tools You Can Take Straight to the Plant Floor</h2>
-    <p class="sub">Built to be opened on a desk or tablet during design reviews, site walkdowns, and PSSR sign-offs.</p>
+    <p class="sub"><strong>This book is made to be used, not merely read.</strong> Keep it open on a desk or tablet during design reviews, concealed-work inspections, and PSSR sign-offs to tick off controls directly.</p>
     <div class="divider"></div>
     <div class="kit-grid">
       <div class="kit-card">
@@ -587,34 +606,57 @@
 <!-- Kindle Edition -->
 <section class="endorse" id="kindle-release">
   <div class="wrap">
-    <span class="kicker">INTERNATIONAL EDITION</span>
-    <h2 style="color:#fff;">Amazon Kindle Edition</h2>
-    <p class="sub" style="color:#a9c6e2;">Grounded in an authoritative published engineering manual and adapted for global EHS &amp; electrical practitioners.</p>
+    <span class="kicker">ENGLISH RELEASE ROADMAP · 1 LIGHTWEIGHT + 1 COMPLETE EDITION</span>
+    <h2 style="color:#fff;">Two Clear Editions—Built to Be Used, Not Just Read</h2>
+    <p class="sub" style="color:#a9c6e2;">There is <strong>exactly one Lightweight Edition</strong> and <strong>one Complete Book Edition</strong>—no fragmented series or filler volumes. Both are practical field toolkits adapted from the published engineering manual (ISBN 978-7-112-32906-9).</p>
     <div class="divider"></div>
     <div class="endorse-grid">
       <div class="endorse-card">
-        <div class="e-t">Published Foundation</div>
-        <p>Based on the original Chinese engineering volume published by China Architecture &amp; Building Press / China City Press (ISBN 978-7-112-32906-9).</p>
+        <div class="e-t">Made for Action, Not Passive Reading</div>
+        <p>Skip textbook theory—every chapter connects engineering risk scenarios directly to executable checklists, design specs, and measurable plant parameters.</p>
       </div>
       <div class="endorse-card">
-        <div class="e-t">Dual-Standard Perspective</div>
-        <p>Bridges international IEC/EN practices with Chinese GB engineering standards—ideal for multinational plants and global EHS teams.</p>
+        <div class="e-t">Published Dual-Standard Foundation</div>
+        <p>Adapted from the authoritative Chinese volume (ISBN 978-7-112-32906-9) and aligned with both European IEC/EN and Chinese GB technical baselines.</p>
       </div>
       <div class="endorse-card">
-        <div class="e-t">Phased Digital Release</div>
-        <p>Launching first as a concise, high-density Kindle Field Guide (Core Methodology &amp; Checklists), followed by the expanded 13-chapter edition.</p>
+        <div class="e-t">Simple 1 + 1 Release Structure</div>
+        <p>Start executing immediately with the single <strong>Lightweight Field Guide</strong>, then expand across your entire facility with the upcoming <strong>Complete 13-Chapter Book Edition</strong>.</p>
+      </div>
+    </div>
+
+    <div class="editions-grid">
+      <div class="edition-card">
+        <span class="edition-tag">EDITION 1 OF 2 · LAUNCHING FIRST</span>
+        <h3>Lightweight Field Guide Edition</h3>
+        <div class="edition-meta">1 Concise Edition · Core Methodology &amp; Checklists</div>
+        <ul>
+          <li><strong>Exactly 1 lightweight edition</strong> distilled for rapid on-site use—zero unnecessary padding</li>
+          <li>Covers the 5-4-3-2-1 governance model, Energy-Release defenses, and key lifecycle gates</li>
+          <li>Built to open during design reviews, concealed-work inspections, and PSSR walkdowns</li>
+        </ul>
+      </div>
+      <div class="edition-card full">
+        <span class="edition-tag">EDITION 2 OF 2 · COMING NEXT</span>
+        <h3>Complete 13-Chapter Book Edition</h3>
+        <div class="edition-meta">Full Unabridged Manual · Pre-Order List Price: $30 USD</div>
+        <ul>
+          <li><strong>The full engineering reference</strong> across all 4 lifecycle stages and 13 chapters</li>
+          <li>Complete five-star quantitative standards, parameters, thresholds, and dual IEC/EN &amp; GB baselines</li>
+          <li>Includes 40+ ready-to-deploy templates, LOTO controls, PM/PdM SOPs, and retirement matrices</li>
+        </ul>
       </div>
     </div>
 
     <div class="cta-wrap">
-      <div style="display:inline-block;background:rgba(255,178,107,.16);color:#ffb26b;font-size:13px;font-weight:700;letter-spacing:1.2px;padding:6px 14px;border-radius:20px;margin-bottom:14px;">FULL EDITION PRE-ORDER PRICE: $30 USD</div>
-      <h3>Available Soon via Amazon Kindle (KDP)</h3>
-      <p>The English Full Edition (Pre-order List Price: <strong>$30 USD</strong>) and our concise Kindle Field Guide are being prepared for release on Amazon. Once live, the direct Amazon Kindle Store link will replace the placeholder below.</p>
+      <div style="display:inline-block;background:rgba(255,178,107,.16);color:#ffb26b;font-size:13px;font-weight:700;letter-spacing:1.2px;padding:6px 14px;border-radius:20px;margin-bottom:14px;">1 LIGHTWEIGHT EDITION (FIRST) · 1 COMPLETE EDITION ($30 USD)</div>
+      <h3>Available via Amazon Kindle (KDP)</h3>
+      <p>Our single <strong>Lightweight Field Guide Edition</strong> launches first on Amazon KDP, followed by the <strong>Complete 13-Chapter Book Edition</strong> (Pre-order List Price: <strong>$30 USD</strong>). Once live, the direct Amazon KDP link will be linked right below.</p>
       <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
         <a class="btn" href="#kindle-release" aria-disabled="true" title="Amazon Kindle link will be added upon KDP publication">Amazon Kindle Store (Link Updating Soon)</a>
-        <a class="btn" style="background:transparent;border:1.5px solid #ffb26b;color:#ffb26b;" href="mailto:marvinc9112@gmail.com?subject=English%20Edition%20Pre-Order%20Notification%20-%20Electrical%20Safety%20Guide">Notify Me: marvinc9112@gmail.com</a>
+        <a class="btn" style="background:transparent;border:1.5px solid #ffb26b;color:#ffb26b;" href="mailto:marvinc9112@gmail.com?subject=English%20Edition%20Notification%20-%20Electrical%20Safety%20Guide">Notify Me: marvinc9112@gmail.com</a>
       </div>
-      <div class="btn-note">Pre-order &amp; Subscription Inquiries: <a href="mailto:marvinc9112@gmail.com" style="color:#ffb26b;text-decoration:underline;">marvinc9112@gmail.com</a> · Author holds full international translation &amp; digital publishing rights</div>
+      <div class="btn-note">Edition &amp; Bulk Inquiries: <a href="mailto:marvinc9112@gmail.com" style="color:#ffb26b;text-decoration:underline;">marvinc9112@gmail.com</a> · Author holds full international translation &amp; digital publishing rights</div>
     </div>
   </div>
 </section>
